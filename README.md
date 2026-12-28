@@ -48,14 +48,10 @@
 <img src="https://gradient-svg-generator.vercel.app/api/svg?text=%20&template=hologram-blue&height=4&color0=0D1117&color1=2563EB&color2=06B6D4&gradientType=horizontal&duration=4s" width="100%"/>
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=YaswanthKalis&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=YaswanthKalis&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![](https://github-stats-extended.vercel.app/api?username=YaswanthKalis&theme=dark&hide_border=false&show_icons=true&include_all_commits=true)
 
-
-<img src="https://gradient-svg-generator.vercel.app/api/svg?text=%20&template=hologram-blue&height=4&color0=0D1117&color1=2563EB&color2=06B6D4&gradientType=horizontal&duration=4s" width="100%"/>
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+![](https://github-stats-extended.vercel.app/api/top-langs/?username=YaswanthKalis&theme=dark&hide_border=false&layout=compact)
 
 <img src="https://gradient-svg-generator.vercel.app/api/svg?text=%20&template=hologram-blue&height=4&color0=0D1117&color1=2563EB&color2=06B6D4&gradientType=horizontal&duration=4s" width="100%"/>
 
